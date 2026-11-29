@@ -1,5 +1,5 @@
 window.INITIAL_MARKET_DATA = {
-  "last_updated": "2026-11-28 04:25:45",
+  "last_updated": "2026-11-29 03:24:50",
   "market_date": "2026-11-27",
   "usdkrw": 1333.9,
   "summary": {
@@ -55,9 +55,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 21.98,
       "change_1d_pct": 0.0,
       "change_1m_pct": -0.94,
-      "change_3m_pct": -5.56,
+      "change_3m_pct": -4.81,
       "change_ytd_pct": 7.74,
-      "change_1y_pct": 12.95,
+      "change_1y_pct": 11.78,
       "dividend_per_share_usd": 0.91,
       "dividend_yield_pct": 1.06,
       "yield_on_cost_pct": 1.36,
@@ -102,9 +102,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 20.11,
       "change_1d_pct": 0.0,
       "change_1m_pct": -0.8,
-      "change_3m_pct": -12.56,
+      "change_3m_pct": -11.62,
       "change_ytd_pct": 6.36,
-      "change_1y_pct": 12.26,
+      "change_1y_pct": 10.98,
       "dividend_per_share_usd": 1.316,
       "dividend_yield_pct": 0.49,
       "yield_on_cost_pct": 0.53,
@@ -149,9 +149,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 3.57,
       "change_1d_pct": 0.0,
       "change_1m_pct": 1.42,
-      "change_3m_pct": 7.41,
+      "change_3m_pct": 8.06,
       "change_ytd_pct": 33.24,
-      "change_1y_pct": 20.26,
+      "change_1y_pct": 19.67,
       "dividend_per_share_usd": 1.055,
       "dividend_yield_pct": 2.96,
       "yield_on_cost_pct": 3.88,
@@ -196,9 +196,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 2.36,
       "change_1d_pct": 0.0,
       "change_1m_pct": -3.02,
-      "change_3m_pct": -12.26,
+      "change_3m_pct": -11.6,
       "change_ytd_pct": 2.27,
-      "change_1y_pct": 10.36,
+      "change_1y_pct": 8.97,
       "dividend_per_share_usd": 0.485,
       "dividend_yield_pct": 0.39,
       "yield_on_cost_pct": 0.47,
@@ -243,9 +243,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 18.78,
       "change_1d_pct": 0.0,
       "change_1m_pct": -0.8,
-      "change_3m_pct": -12.56,
+      "change_3m_pct": -11.62,
       "change_ytd_pct": 6.36,
-      "change_1y_pct": 12.26,
+      "change_1y_pct": 10.98,
       "dividend_per_share_usd": 1.316,
       "dividend_yield_pct": 0.49,
       "yield_on_cost_pct": 0.51,
@@ -290,9 +290,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 6.2,
       "change_1d_pct": 0.0,
       "change_1m_pct": 6.35,
-      "change_3m_pct": -11.47,
+      "change_3m_pct": -10.65,
       "change_ytd_pct": -9.26,
-      "change_1y_pct": 1.14,
+      "change_1y_pct": -2.82,
       "dividend_per_share_usd": 2.6,
       "dividend_yield_pct": 0.83,
       "yield_on_cost_pct": 0.76,
@@ -337,9 +337,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 4.76,
       "change_1d_pct": 0.0,
       "change_1m_pct": -3.45,
-      "change_3m_pct": -20.05,
+      "change_3m_pct": -19.78,
       "change_ytd_pct": -11.98,
-      "change_1y_pct": -8.54,
+      "change_1y_pct": -8.86,
       "dividend_per_share_usd": 0.86,
       "dividend_yield_pct": 0.31,
       "yield_on_cost_pct": 0.27,
@@ -384,9 +384,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 3.89,
       "change_1d_pct": 0.0,
       "change_1m_pct": -6.94,
-      "change_3m_pct": -4.33,
+      "change_3m_pct": -3.03,
       "change_ytd_pct": 2.75,
-      "change_1y_pct": 29.84,
+      "change_1y_pct": 29.45,
       "dividend_per_share_usd": 3.71,
       "dividend_yield_pct": 0.75,
       "yield_on_cost_pct": 0.94,
@@ -431,9 +431,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 3.22,
       "change_1d_pct": 0.0,
       "change_1m_pct": 2.3,
-      "change_3m_pct": 5.78,
+      "change_3m_pct": 5.07,
       "change_ytd_pct": 6.46,
-      "change_1y_pct": -7.31,
+      "change_1y_pct": -8.39,
       "dividend_per_share_usd": 0.26,
       "dividend_yield_pct": 0.14,
       "yield_on_cost_pct": 0.13,
@@ -478,9 +478,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 2.08,
       "change_1d_pct": 0.0,
       "change_1m_pct": 0.26,
-      "change_3m_pct": 1.65,
+      "change_3m_pct": 0.88,
       "change_ytd_pct": 16.29,
-      "change_1y_pct": 13.09,
+      "change_1y_pct": 11.88,
       "dividend_per_share_usd": 2.13,
       "dividend_yield_pct": 3.2,
       "yield_on_cost_pct": 3.23,
@@ -525,9 +525,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 2.3,
       "change_1d_pct": 0.0,
       "change_1m_pct": -0.32,
-      "change_3m_pct": 7.91,
+      "change_3m_pct": 7.56,
       "change_ytd_pct": 20.47,
-      "change_1y_pct": 28.32,
+      "change_1y_pct": 28.29,
       "dividend_per_share_usd": 2.55,
       "dividend_yield_pct": 1.38,
       "yield_on_cost_pct": 1.71,
@@ -572,9 +572,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 1.34,
       "change_1d_pct": 0.0,
       "change_1m_pct": -20.57,
-      "change_3m_pct": -45.14,
+      "change_3m_pct": -44.19,
       "change_ytd_pct": -52.67,
-      "change_1y_pct": -45.8,
+      "change_1y_pct": -46.65,
       "dividend_per_share_usd": 0.0,
       "dividend_yield_pct": 0.0,
       "yield_on_cost_pct": 0.0,
@@ -614,9 +614,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 1.05,
       "change_1d_pct": 0.0,
       "change_1m_pct": 7.92,
-      "change_3m_pct": 35.53,
+      "change_3m_pct": 36.57,
       "change_ytd_pct": 25.13,
-      "change_1y_pct": 44.25,
+      "change_1y_pct": 39.94,
       "dividend_per_share_usd": 0.9,
       "dividend_yield_pct": 0.54,
       "yield_on_cost_pct": 0.69,
@@ -659,9 +659,9 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 2.15,
       "change_1d_pct": 0.0,
       "change_1m_pct": 2.3,
-      "change_3m_pct": -15.41,
+      "change_3m_pct": -14.73,
       "change_ytd_pct": 33.35,
-      "change_1y_pct": 33.16,
+      "change_1y_pct": 28.59,
       "dividend_per_share_usd": 0.0,
       "dividend_yield_pct": 0.0,
       "yield_on_cost_pct": 0.0,
@@ -701,7 +701,7 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 0.34,
       "change_1d_pct": 0.0,
       "change_1m_pct": 0.22,
-      "change_3m_pct": 0.68,
+      "change_3m_pct": 0.67,
       "change_ytd_pct": 3.38,
       "change_1y_pct": 2.58,
       "dividend_per_share_usd": 3.648,
@@ -755,7 +755,7 @@ window.INITIAL_MARKET_DATA = {
       "weight_of_equity_pct": 5.88,
       "change_1d_pct": 0.0,
       "change_1m_pct": 0.22,
-      "change_3m_pct": 0.68,
+      "change_3m_pct": 0.67,
       "change_ytd_pct": 3.38,
       "change_1y_pct": 2.58,
       "dividend_per_share_usd": 3.648,
@@ -3506,7 +3506,7 @@ window.INITIAL_MARKET_DATA = {
       "benchmark_series": {
         "BTC": [
           0.0,
-          0.19
+          -0.85
         ],
         "SNP": [
           0.0,
@@ -3528,7 +3528,7 @@ window.INITIAL_MARKET_DATA = {
       "benchmark_series_usd": {
         "BTC": [
           0.0,
-          0.19
+          -0.85
         ],
         "SNP": [
           0.0,
@@ -3550,7 +3550,7 @@ window.INITIAL_MARKET_DATA = {
       "benchmark_series_krw": {
         "BTC": [
           0.0,
-          0.26
+          -0.78
         ],
         "SNP": [
           0.0,
@@ -3572,7 +3572,7 @@ window.INITIAL_MARKET_DATA = {
       "benchmark_index_usd": {
         "BTC": [
           100.0,
-          100.19
+          99.15
         ],
         "SNP": [
           100.0,
@@ -3594,7 +3594,7 @@ window.INITIAL_MARKET_DATA = {
       "benchmark_index_krw": {
         "BTC": [
           100.0,
-          100.26
+          99.22
         ],
         "SNP": [
           100.0,
@@ -3615,7 +3615,7 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics": {
         "BTC": {
-          "total_return_pct": 0.19,
+          "total_return_pct": -0.85,
           "cagr_pct": 0.0,
           "volatility_pct": 0.0,
           "sharpe": 0.0,
@@ -3667,7 +3667,7 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_usd": {
         "BTC": {
-          "total_return_pct": 0.19,
+          "total_return_pct": -0.85,
           "cagr_pct": 0.0,
           "volatility_pct": 0.0,
           "sharpe": 0.0,
@@ -3719,7 +3719,7 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_krw": {
         "BTC": {
-          "total_return_pct": 0.26,
+          "total_return_pct": -0.78,
           "cagr_pct": 0.0,
           "volatility_pct": 0.0,
           "sharpe": 0.0,
@@ -4052,7 +4052,7 @@ window.INITIAL_MARKET_DATA = {
           -24.68,
           -26.48,
           -25.7,
-          -25.56
+          -26.33
         ],
         "SNP": [
           0.0,
@@ -4174,7 +4174,7 @@ window.INITIAL_MARKET_DATA = {
           -24.68,
           -26.48,
           -25.7,
-          -25.56
+          -26.33
         ],
         "SNP": [
           0.0,
@@ -4296,7 +4296,7 @@ window.INITIAL_MARKET_DATA = {
           -23.69,
           -25.69,
           -24.82,
-          -24.62
+          -25.41
         ],
         "SNP": [
           0.0,
@@ -4418,7 +4418,7 @@ window.INITIAL_MARKET_DATA = {
           75.32,
           73.52,
           74.3,
-          74.44
+          73.67
         ],
         "SNP": [
           100.0,
@@ -4540,7 +4540,7 @@ window.INITIAL_MARKET_DATA = {
           76.31,
           74.31,
           75.18,
-          75.38
+          74.59
         ],
         "SNP": [
           100.0,
@@ -4641,14 +4641,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics": {
         "BTC": {
-          "total_return_pct": -25.56,
-          "cagr_pct": -97.11,
-          "volatility_pct": 43.33,
-          "sharpe": -8.0,
-          "sortino": -8.05,
+          "total_return_pct": -26.33,
+          "cagr_pct": -97.45,
+          "volatility_pct": 43.01,
+          "sharpe": -8.35,
+          "sortino": -8.32,
           "mdd_pct": -26.87,
-          "beta": 1.03,
-          "win_rate_pct": 33.3
+          "beta": 1.0,
+          "win_rate_pct": 28.6
         },
         "SNP": {
           "total_return_pct": -5.77,
@@ -4693,14 +4693,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_usd": {
         "BTC": {
-          "total_return_pct": -25.56,
-          "cagr_pct": -97.11,
-          "volatility_pct": 43.33,
-          "sharpe": -8.0,
-          "sortino": -8.05,
+          "total_return_pct": -26.33,
+          "cagr_pct": -97.45,
+          "volatility_pct": 43.01,
+          "sharpe": -8.35,
+          "sortino": -8.32,
           "mdd_pct": -26.87,
-          "beta": 1.03,
-          "win_rate_pct": 33.3
+          "beta": 1.0,
+          "win_rate_pct": 28.6
         },
         "SNP": {
           "total_return_pct": -5.77,
@@ -4745,14 +4745,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_krw": {
         "BTC": {
-          "total_return_pct": -24.62,
-          "cagr_pct": -96.64,
-          "volatility_pct": 46.69,
-          "sharpe": -7.08,
-          "sortino": -7.46,
+          "total_return_pct": -25.41,
+          "cagr_pct": -97.03,
+          "volatility_pct": 46.39,
+          "sharpe": -7.4,
+          "sortino": -7.73,
           "mdd_pct": -27.31,
-          "beta": 1.03,
-          "win_rate_pct": 38.1
+          "beta": 1.01,
+          "win_rate_pct": 33.3
         },
         "SNP": {
           "total_return_pct": -4.58,
@@ -5532,7 +5532,7 @@ window.INITIAL_MARKET_DATA = {
           -21.35,
           -23.23,
           -22.42,
-          -22.27
+          -23.08
         ],
         "SNP": [
           0.0,
@@ -5864,7 +5864,7 @@ window.INITIAL_MARKET_DATA = {
           -21.35,
           -23.23,
           -22.42,
-          -22.27
+          -23.08
         ],
         "SNP": [
           0.0,
@@ -6196,7 +6196,7 @@ window.INITIAL_MARKET_DATA = {
           -23.41,
           -25.43,
           -24.55,
-          -24.35
+          -25.14
         ],
         "SNP": [
           0.0,
@@ -6528,7 +6528,7 @@ window.INITIAL_MARKET_DATA = {
           78.65,
           76.77,
           77.58,
-          77.73
+          76.92
         ],
         "SNP": [
           100.0,
@@ -6860,7 +6860,7 @@ window.INITIAL_MARKET_DATA = {
           76.59,
           74.57,
           75.45,
-          75.65
+          74.86
         ],
         "SNP": [
           100.0,
@@ -7129,14 +7129,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics": {
         "BTC": {
-          "total_return_pct": -22.27,
-          "cagr_pct": -63.5,
+          "total_return_pct": -23.08,
+          "cagr_pct": -64.99,
           "volatility_pct": 38.5,
-          "sharpe": -2.53,
-          "sortino": -3.34,
+          "sharpe": -2.64,
+          "sortino": -3.48,
           "mdd_pct": -32.11,
-          "beta": 1.26,
-          "win_rate_pct": 41.3
+          "beta": 1.24,
+          "win_rate_pct": 39.7
         },
         "SNP": {
           "total_return_pct": -5.37,
@@ -7181,14 +7181,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_usd": {
         "BTC": {
-          "total_return_pct": -22.27,
-          "cagr_pct": -63.5,
+          "total_return_pct": -23.08,
+          "cagr_pct": -64.99,
           "volatility_pct": 38.5,
-          "sharpe": -2.53,
-          "sortino": -3.34,
+          "sharpe": -2.64,
+          "sortino": -3.48,
           "mdd_pct": -32.11,
-          "beta": 1.26,
-          "win_rate_pct": 41.3
+          "beta": 1.24,
+          "win_rate_pct": 39.7
         },
         "SNP": {
           "total_return_pct": -5.37,
@@ -7233,14 +7233,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_krw": {
         "BTC": {
-          "total_return_pct": -24.35,
-          "cagr_pct": -67.25,
-          "volatility_pct": 40.68,
-          "sharpe": -2.64,
-          "sortino": -3.45,
+          "total_return_pct": -25.14,
+          "cagr_pct": -68.59,
+          "volatility_pct": 40.66,
+          "sharpe": -2.74,
+          "sortino": -3.58,
           "mdd_pct": -34.56,
-          "beta": 1.18,
-          "win_rate_pct": 44.4
+          "beta": 1.16,
+          "win_rate_pct": 42.9
         },
         "SNP": {
           "total_return_pct": -7.9,
@@ -8309,7 +8309,7 @@ window.INITIAL_MARKET_DATA = {
         15868.29,
         15969.36,
         16104.19,
-        16177.25,
+        16177.26,
         16101.8,
         15881.56,
         15285.68,
@@ -8440,25 +8440,25 @@ window.INITIAL_MARKET_DATA = {
         13592392.0,
         13617478.0,
         13745270.0,
-        13726429.0,
-        13661489.0,
-        13846785.0,
+        13726428.0,
+        13661488.0,
+        13846784.0,
         13955383.0,
-        14067061.0,
+        14067062.0,
         14008950.0,
         13966516.0,
         14040057.0,
         13764349.0,
         13937649.0,
-        13879731.0,
+        13879732.0,
         13850320.0,
         13764489.0,
         15878725.0,
-        15806677.0,
+        15806676.0,
         15706135.0,
-        15633873.0,
+        15633872.0,
         15908583.0,
-        15779154.0,
+        15779155.0,
         15552578.0,
         15597468.0,
         16090868.0,
@@ -8467,24 +8467,24 @@ window.INITIAL_MARKET_DATA = {
         15995245.0,
         15612179.0,
         15578430.0,
-        15590679.0,
+        15590680.0,
         15661175.0,
-        15629491.0,
+        15629492.0,
         15785416.0,
-        15599001.0,
+        15599002.0,
         15668768.0,
         15798770.0,
-        15521177.0,
+        15521178.0,
         15566083.0,
-        15622803.0,
-        15624681.0,
-        16117628.0,
+        15622804.0,
+        15624680.0,
+        16117629.0,
         15883828.0,
         15904631.0,
         16161021.0,
         15907465.0,
         15987571.0,
-        15792235.0,
+        15792236.0,
         15608885.0,
         16094823.0,
         15971867.0,
@@ -8499,8 +8499,8 @@ window.INITIAL_MARKET_DATA = {
         15176724.0,
         15732747.0,
         15734229.0,
-        15860155.0,
-        15903229.0,
+        15860154.0,
+        15903228.0,
         16035968.0,
         16404499.0,
         16263788.0,
@@ -8508,13 +8508,13 @@ window.INITIAL_MARKET_DATA = {
         17536086.0,
         17693035.0,
         18820861.0,
-        20026995.0,
-        21409138.0,
+        20026996.0,
+        21409137.0,
         21511412.0,
         21487986.0,
-        22049476.0,
-        21815495.0,
-        22103665.0,
+        22049477.0,
+        21815496.0,
+        22103664.0,
         22021599.0,
         21769708.0,
         21812251.0,
@@ -8526,28 +8526,28 @@ window.INITIAL_MARKET_DATA = {
         22051709.0,
         22558066.0,
         22625635.0,
-        22742789.0,
-        23203122.0,
-        23410229.0,
+        22742791.0,
+        23203123.0,
+        23410228.0,
         23141716.0,
         23138264.0,
         22873650.0,
         23411340.0,
         23307893.0,
-        23449589.0,
+        23449590.0,
         23906536.0,
         23705292.0,
         23851788.0,
         23878829.0,
-        24266432.0,
-        24448200.0,
+        24266431.0,
+        24448201.0,
         24419986.0,
-        24300533.0,
+        24300534.0,
         23434018.0,
         23925012.0,
         23388110.0,
-        22865944.0,
-        23346199.0,
+        22865943.0,
+        23346200.0,
         23363106.0,
         23786222.0,
         23533335.0,
@@ -8579,7 +8579,7 @@ window.INITIAL_MARKET_DATA = {
         22317635.0,
         23168262.0,
         23213501.0,
-        22667731.0,
+        22667732.0,
         23087902.0,
         22979175.0,
         23620605.0,
@@ -10093,7 +10093,7 @@ window.INITIAL_MARKET_DATA = {
           -30.05,
           -31.72,
           -31.0,
-          -30.87
+          -31.59
         ],
         "SNP": [
           0.0,
@@ -10796,7 +10796,7 @@ window.INITIAL_MARKET_DATA = {
           9.03,
           8.78,
           9.4,
-          9.7,
+          9.71,
           10.36,
           10.35,
           13.01,
@@ -11250,7 +11250,7 @@ window.INITIAL_MARKET_DATA = {
           -30.05,
           -31.72,
           -31.0,
-          -30.87
+          -31.59
         ],
         "SNP": [
           0.0,
@@ -11953,7 +11953,7 @@ window.INITIAL_MARKET_DATA = {
           9.03,
           8.78,
           9.4,
-          9.7,
+          9.71,
           10.36,
           10.35,
           13.01,
@@ -12407,7 +12407,7 @@ window.INITIAL_MARKET_DATA = {
           -34.6,
           -36.32,
           -35.57,
-          -35.41
+          -36.08
         ],
         "SNP": [
           0.0,
@@ -13564,7 +13564,7 @@ window.INITIAL_MARKET_DATA = {
           69.95,
           68.28,
           69.0,
-          69.13
+          68.41
         ],
         "SNP": [
           100.0,
@@ -14267,7 +14267,7 @@ window.INITIAL_MARKET_DATA = {
           109.03,
           108.78,
           109.4,
-          109.7,
+          109.71,
           110.36,
           110.35,
           113.01,
@@ -14721,7 +14721,7 @@ window.INITIAL_MARKET_DATA = {
           65.4,
           63.68,
           64.43,
-          64.59
+          63.92
         ],
         "SNP": [
           100.0,
@@ -15650,14 +15650,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics": {
         "BTC": {
-          "total_return_pct": -30.87,
-          "cagr_pct": -33.51,
-          "volatility_pct": 44.16,
-          "sharpe": -0.8,
-          "sortino": -1.11,
+          "total_return_pct": -31.59,
+          "cagr_pct": -34.27,
+          "volatility_pct": 44.17,
+          "sharpe": -0.82,
+          "sortino": -1.15,
           "mdd_pct": -39.59,
-          "beta": 1.4,
-          "win_rate_pct": 46.5
+          "beta": 1.39,
+          "win_rate_pct": 46.1
         },
         "SNP": {
           "total_return_pct": 6.6,
@@ -15702,14 +15702,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_usd": {
         "BTC": {
-          "total_return_pct": -30.87,
-          "cagr_pct": -33.51,
-          "volatility_pct": 44.16,
-          "sharpe": -0.8,
-          "sortino": -1.11,
+          "total_return_pct": -31.59,
+          "cagr_pct": -34.27,
+          "volatility_pct": 44.17,
+          "sharpe": -0.82,
+          "sortino": -1.15,
           "mdd_pct": -39.59,
-          "beta": 1.4,
-          "win_rate_pct": 46.5
+          "beta": 1.39,
+          "win_rate_pct": 46.1
         },
         "SNP": {
           "total_return_pct": 6.6,
@@ -15754,14 +15754,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_krw": {
         "BTC": {
-          "total_return_pct": -35.41,
-          "cagr_pct": -38.31,
-          "volatility_pct": 46.12,
-          "sharpe": -0.91,
-          "sortino": -1.29,
+          "total_return_pct": -36.08,
+          "cagr_pct": -39.02,
+          "volatility_pct": 46.13,
+          "sharpe": -0.93,
+          "sortino": -1.32,
           "mdd_pct": -45.03,
-          "beta": 1.25,
-          "win_rate_pct": 45.6
+          "beta": 1.24,
+          "win_rate_pct": 45.2
         },
         "SNP": {
           "total_return_pct": -0.39,
@@ -16959,7 +16959,7 @@ window.INITIAL_MARKET_DATA = {
         15868.29,
         15969.36,
         16104.19,
-        16177.25,
+        16177.26,
         16101.8,
         15881.56,
         15285.68,
@@ -17086,19 +17086,19 @@ window.INITIAL_MARKET_DATA = {
         15996.13
       ],
       "portfolio_values_krw": [
-        13917124.0,
+        13917123.0,
         13969128.0,
-        13887444.0,
-        13940867.0,
+        13887443.0,
+        13940866.0,
         13953003.0,
         13926957.0,
         14050684.0,
         14043012.0,
         14022287.0,
-        14111392.0,
+        14111393.0,
         14101588.0,
         13805983.0,
-        13725752.0,
+        13725751.0,
         13669836.0,
         13483066.0,
         13625176.0,
@@ -17106,32 +17106,32 @@ window.INITIAL_MARKET_DATA = {
         13871329.0,
         13976693.0,
         14042524.0,
-        13753187.0,
+        13753186.0,
         13646081.0,
-        13570108.0,
+        13570107.0,
         13506723.0,
         13592392.0,
         13617478.0,
         13745270.0,
-        13726429.0,
-        13661489.0,
-        13846785.0,
+        13726428.0,
+        13661488.0,
+        13846784.0,
         13955383.0,
-        14067061.0,
+        14067062.0,
         14008950.0,
         13966516.0,
         14040057.0,
         13764349.0,
         13937649.0,
-        13879731.0,
+        13879732.0,
         13850320.0,
         13764489.0,
         15878725.0,
-        15806677.0,
+        15806676.0,
         15706135.0,
-        15633873.0,
+        15633872.0,
         15908583.0,
-        15779154.0,
+        15779155.0,
         15552578.0,
         15597468.0,
         16090868.0,
@@ -17140,24 +17140,24 @@ window.INITIAL_MARKET_DATA = {
         15995245.0,
         15612179.0,
         15578430.0,
-        15590679.0,
+        15590680.0,
         15661175.0,
-        15629491.0,
+        15629492.0,
         15785416.0,
-        15599001.0,
+        15599002.0,
         15668768.0,
         15798770.0,
-        15521177.0,
+        15521178.0,
         15566083.0,
-        15622803.0,
-        15624681.0,
-        16117628.0,
+        15622804.0,
+        15624680.0,
+        16117629.0,
         15883828.0,
         15904631.0,
         16161021.0,
         15907465.0,
         15987571.0,
-        15792235.0,
+        15792236.0,
         15608885.0,
         16094823.0,
         15971867.0,
@@ -17172,8 +17172,8 @@ window.INITIAL_MARKET_DATA = {
         15176724.0,
         15732747.0,
         15734229.0,
-        15860155.0,
-        15903229.0,
+        15860154.0,
+        15903228.0,
         16035968.0,
         16404499.0,
         16263788.0,
@@ -17181,13 +17181,13 @@ window.INITIAL_MARKET_DATA = {
         17536086.0,
         17693035.0,
         18820861.0,
-        20026995.0,
-        21409138.0,
+        20026996.0,
+        21409137.0,
         21511412.0,
         21487986.0,
-        22049476.0,
-        21815495.0,
-        22103665.0,
+        22049477.0,
+        21815496.0,
+        22103664.0,
         22021599.0,
         21769708.0,
         21812251.0,
@@ -17199,28 +17199,28 @@ window.INITIAL_MARKET_DATA = {
         22051709.0,
         22558066.0,
         22625635.0,
-        22742789.0,
-        23203122.0,
-        23410229.0,
+        22742791.0,
+        23203123.0,
+        23410228.0,
         23141716.0,
         23138264.0,
         22873650.0,
         23411340.0,
         23307893.0,
-        23449589.0,
+        23449590.0,
         23906536.0,
         23705292.0,
         23851788.0,
         23878829.0,
-        24266432.0,
-        24448200.0,
+        24266431.0,
+        24448201.0,
         24419986.0,
-        24300533.0,
+        24300534.0,
         23434018.0,
         23925012.0,
         23388110.0,
-        22865944.0,
-        23346199.0,
+        22865943.0,
+        23346200.0,
         23363106.0,
         23786222.0,
         23533335.0,
@@ -17252,7 +17252,7 @@ window.INITIAL_MARKET_DATA = {
         22317635.0,
         23168262.0,
         23213501.0,
-        22667731.0,
+        22667732.0,
         23087902.0,
         22979175.0,
         23620605.0,
@@ -17473,7 +17473,7 @@ window.INITIAL_MARKET_DATA = {
         111.04,
         111.81,
         111.13,
-        108.86,
+        108.87,
         111.21,
         111.85,
         114.47,
@@ -17981,7 +17981,7 @@ window.INITIAL_MARKET_DATA = {
         11.04,
         11.81,
         11.13,
-        8.86,
+        8.87,
         11.21,
         11.85,
         14.47,
@@ -18235,7 +18235,7 @@ window.INITIAL_MARKET_DATA = {
         11.04,
         11.81,
         11.13,
-        8.86,
+        8.87,
         11.21,
         11.85,
         14.47,
@@ -18619,9 +18619,9 @@ window.INITIAL_MARKET_DATA = {
         "beta": 1.17,
         "win_rate_pct": 51.8,
         "profit_usd": 642.52,
-        "profit_krw": -925934.0,
+        "profit_krw": -925933.0,
         "raw_asset_change_usd": 6495.87,
-        "raw_asset_change_krw": 7574159.0
+        "raw_asset_change_krw": 7574160.0
       },
       "portfolio_metrics_usd": {
         "total_return_pct": 6.38,
@@ -18633,9 +18633,9 @@ window.INITIAL_MARKET_DATA = {
         "beta": 1.17,
         "win_rate_pct": 51.8,
         "profit_usd": 642.52,
-        "profit_krw": -925934.0,
+        "profit_krw": -925933.0,
         "raw_asset_change_usd": 6495.87,
-        "raw_asset_change_krw": 7574159.0
+        "raw_asset_change_krw": 7574160.0
       },
       "portfolio_metrics_krw": {
         "total_return_pct": -2.43,
@@ -18647,9 +18647,9 @@ window.INITIAL_MARKET_DATA = {
         "beta": 1.1,
         "win_rate_pct": 47.8,
         "profit_usd": 642.52,
-        "profit_krw": -925934.0,
+        "profit_krw": -925933.0,
         "raw_asset_change_usd": 6495.87,
-        "raw_asset_change_krw": 7574159.0
+        "raw_asset_change_krw": 7574160.0
       },
       "benchmark_series": {
         "BTC": [
@@ -18904,7 +18904,7 @@ window.INITIAL_MARKET_DATA = {
           -32.38,
           -33.99,
           -33.3,
-          -33.17
+          -33.86
         ],
         "SNP": [
           0.0,
@@ -20176,7 +20176,7 @@ window.INITIAL_MARKET_DATA = {
           -32.38,
           -33.99,
           -33.3,
-          -33.17
+          -33.86
         ],
         "SNP": [
           0.0,
@@ -21448,7 +21448,7 @@ window.INITIAL_MARKET_DATA = {
           -37.94,
           -39.58,
           -38.86,
-          -38.71
+          -39.34
         ],
         "SNP": [
           0.0,
@@ -22720,7 +22720,7 @@ window.INITIAL_MARKET_DATA = {
           67.62,
           66.01,
           66.7,
-          66.83
+          66.14
         ],
         "SNP": [
           100.0,
@@ -23992,7 +23992,7 @@ window.INITIAL_MARKET_DATA = {
           62.06,
           60.42,
           61.14,
-          61.29
+          60.66
         ],
         "SNP": [
           100.0,
@@ -25013,14 +25013,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics": {
         "BTC": {
-          "total_return_pct": -33.17,
-          "cagr_pct": -33.28,
+          "total_return_pct": -33.86,
+          "cagr_pct": -33.97,
           "volatility_pct": 43.61,
-          "sharpe": -0.8,
-          "sortino": -1.12,
+          "sharpe": -0.83,
+          "sortino": -1.15,
           "mdd_pct": -39.59,
           "beta": 1.4,
-          "win_rate_pct": 46.6
+          "win_rate_pct": 46.2
         },
         "SNP": {
           "total_return_pct": 7.12,
@@ -25065,14 +25065,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_usd": {
         "BTC": {
-          "total_return_pct": -33.17,
-          "cagr_pct": -33.28,
+          "total_return_pct": -33.86,
+          "cagr_pct": -33.97,
           "volatility_pct": 43.61,
-          "sharpe": -0.8,
-          "sortino": -1.12,
+          "sharpe": -0.83,
+          "sortino": -1.15,
           "mdd_pct": -39.59,
           "beta": 1.4,
-          "win_rate_pct": 46.6
+          "win_rate_pct": 46.2
         },
         "SNP": {
           "total_return_pct": 7.12,
@@ -25117,14 +25117,14 @@ window.INITIAL_MARKET_DATA = {
       },
       "benchmark_metrics_krw": {
         "BTC": {
-          "total_return_pct": -38.71,
-          "cagr_pct": -38.83,
-          "volatility_pct": 45.38,
-          "sharpe": -0.95,
-          "sortino": -1.34,
+          "total_return_pct": -39.34,
+          "cagr_pct": -39.46,
+          "volatility_pct": 45.39,
+          "sharpe": -0.97,
+          "sortino": -1.38,
           "mdd_pct": -45.03,
-          "beta": 1.24,
-          "win_rate_pct": 45.8
+          "beta": 1.23,
+          "win_rate_pct": 45.4
         },
         "SNP": {
           "total_return_pct": -1.76,
